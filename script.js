@@ -50,3 +50,29 @@ console.log("Hello World");
 //   `;
 //   document.body.appendChild(modal);
 // });
+
+// var name = "Ali";
+
+// console.log(name);
+
+// a = "1";
+
+// if (a === "1" && b != undefined) {
+//   console.log("_____________");
+// } else {
+//   console.log("************");
+// }
+
+function greet(name, age) {
+  return `Hello, ${name}! Are you ${age} years old?`;
+}
+
+var result = greet("Ali", 20);
+var result2 = greet("Hassan", 41);
+var result3 = greet("Hoesein", 25);
+var result4 = greet("Reza", 60);
+
+console.log(result);
+console.log(result2);
+console.log(result3);
+console.log(result4);
