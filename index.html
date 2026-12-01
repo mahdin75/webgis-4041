@@ -1,0 +1,211 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGIS 4041</title>
+    <style>
+      :root {
+        --ink: #1c2b24;
+        --muted: #4d6156;
+        --paper: #f6f3ec;
+        --card: #fffdf8;
+        --line: #d9d1c3;
+        --pine: #1f6b4a;
+        --pine-deep: #144833;
+        --sand: #e7d7b8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        color: var(--ink);
+        background: var(--paper);
+        line-height: 1.6;
+      }
+
+      a {
+        color: var(--pine-deep);
+      }
+
+      header {
+        background: var(--pine-deep);
+        color: #f7f4ee;
+        padding: 3.5rem 1.5rem 3rem;
+      }
+
+      header p,
+      header a {
+        color: #d7e6dc;
+      }
+
+      .wrap {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+
+      .eyebrow {
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        font-family: "Segoe UI", sans-serif;
+        font-size: 0.78rem;
+        margin: 0 0 0.6rem;
+      }
+
+      h1 {
+        font-size: 2.6rem;
+        line-height: 1.15;
+        margin: 0 0 0.8rem;
+      }
+
+      h2 {
+        font-size: 1.45rem;
+        margin: 0 0 0.6rem;
+      }
+
+      main {
+        padding: 2rem 1.5rem 3rem;
+      }
+
+      section {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 1.4rem 1.5rem;
+        margin-bottom: 1rem;
+      }
+
+      ul,
+      ol {
+        margin: 0.4rem 0 0;
+        padding-left: 1.2rem;
+      }
+
+      li + li {
+        margin-top: 0.35rem;
+      }
+
+      .topics {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.75rem;
+        margin-top: 0.8rem;
+      }
+
+      .topic {
+        background: #f3eee4;
+        border-radius: 8px;
+        padding: 0.8rem 0.9rem;
+      }
+
+      .topic strong {
+        display: block;
+        font-family: "Segoe UI", sans-serif;
+        font-size: 0.95rem;
+      }
+
+      .topic span {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      footer {
+        padding: 0 1.5rem 2.5rem;
+        color: var(--muted);
+        font-family: "Segoe UI", sans-serif;
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 640px) {
+        h1 {
+          font-size: 2.1rem;
+        }
+
+        .topics {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <p class="eyebrow">Course page · WebGIS 4041</p>
+        <h1>Maps on the web, built with plain HTML</h1>
+        <p>
+          A starting page for GIS students learning how geographic information
+          becomes a web page: structure first, then style, then interaction.
+        </p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section>
+        <h2>What this course covers</h2>
+        <p>
+          WebGIS is the practice of publishing maps and spatial data in a
+          browser. Before libraries and servers, a page needs solid HTML:
+          headings, sections, lists, and links that a reader (and a screen
+          reader) can follow.
+        </p>
+      </section>
+
+      <section>
+        <h2>This week</h2>
+        <ol>
+          <li>
+            Write a page that stands alone in one <code>.html</code> file.
+          </li>
+          <li>Mark up the content with headings, paragraphs, and lists.</li>
+          <li>Save the file, open it in a browser, and commit it with Git.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Topics</h2>
+        <div class="topics">
+          <div class="topic">
+            <strong>HTML structure</strong>
+            <span>Document, head, body, and semantic sections.</span>
+          </div>
+          <div class="topic">
+            <strong>Spatial data</strong>
+            <span>GeoJSON, shapefiles, and what belongs in Git.</span>
+          </div>
+          <div class="topic">
+            <strong>Web maps</strong>
+            <span>How a basemap, layers, and popups fit on a page.</span>
+          </div>
+          <div class="topic">
+            <strong>Version control</strong>
+            <span>Commit, branch, and share the page on GitHub.</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Useful links</h2>
+        <ul>
+          <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+              >MDN: HTML</a
+            >
+          </li>
+          <li><a href="https://git-scm.com/book/en/v2">Pro Git book</a></li>
+          <li><a href="https://docs.qgis.org/">QGIS documentation</a></li>
+          <li><a href="https://geojson.org/">GeoJSON specification</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        WebGIS 4041 · one HTML file, no external stylesheet or script.
+      </div>
+    </footer>
+  </body>
+</html>
